@@ -12,10 +12,10 @@
 
 | 超商 | 檔名前綴 | 筆數 | 更新日期 | 爬蟲 | 資料來源 |
 | --- | --- | --- | --- | --- | --- |
-| 7-ELEVEN | `stores-711` | 7368 | 2026/12/14 | `711.py` | ibon 門市查詢 |
-| 全家 | `stores-familymart` | 4547 | 2026/12/14 | `familymart.py` | 全家店鋪地圖 api.map.com.tw |
-| 萊爾富 | `stores-hilife` | 1859 | 2026/12/14 | `hilife.py` | 萊爾富官網 webapi |
-| OK超商 | `stores-okmart` | 372 | 2026/12/14 | `okmart.py` | OK超商官網門市查詢（含 OK mini） |
+| 7-ELEVEN | `stores-711` | 7370 | 2026/12/16 | `711.py` | ibon 門市查詢 |
+| 全家 | `stores-familymart` | 4547 | 2026/12/16 | `familymart.py` | 全家店鋪地圖 api.map.com.tw |
+| 萊爾富 | `stores-hilife` | 1860 | 2026/12/16 | `hilife.py` | 萊爾富官網 webapi |
+| OK超商 | `stores-okmart` | 371 | 2026/12/16 | `okmart.py` | OK超商官網門市查詢（含 OK mini） |
 
 > 7-ELEVEN 另會輸出內容完全相同的 `stores.*`（無品牌後綴的歷史檔名），供既有下游繼續使用；新串接請使用 `stores-711.*`。
 
